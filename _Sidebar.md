@@ -1,2 +1,1 @@
-Get help from the SDP team
-[Ask SDP](http://support.sdp.vic.gov.au)
+Need help? Contact the Single Digital Presence team via our [service desk](support.sdp.vic.gov.au)
